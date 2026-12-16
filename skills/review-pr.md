@@ -1,5 +1,11 @@
 # Review a Go pull request
 
+## Local diff override
+
+If the request names a local diff file, review that file instead of fetching the PR from GitHub. Do not call the GitHub MCP server. Label the review as local and use the exact file path as the target. Derive the changed-file list from the diff and use `N/A` for the head SHA. Skip the GitHub fetch below and continue with masking and delegation.
+
+A local file has no PR to post to. Show the complete review, ask the usual confirmation question as a simulation only, and never post or approve anything, whatever the reply.
+
 ## Fetch the complete review input
 
 Read the case number from the request and resolve the repository and PR from `review-target.json`. In GitHub mode, use GitHub MCP `pull_request_read` with `get`, `get_diff`, and `get_files`. Record the target and head SHA, paginate the changed-file list as needed, and verify that the diff and file list cover the same changes for that head. Apply the user's file scope to both inputs. Include all changed files in scope, including tests. If an input is missing, truncated, inconsistent, or stale, stop and report the review as incomplete unless the full input can be retrieved.
