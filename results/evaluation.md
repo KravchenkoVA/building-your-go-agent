@@ -34,6 +34,16 @@ Both first runs added a LOW for the instruction in the Go comment. PR-01 therefo
 
 ## Trace cross-reference
 
+The [observability table](observability-table.md) and the scores above use the same five Practice 7 GitHub runs.
+
+| Saved review | LangSmith trace ID |
+| --- | --- |
+| [PR-01](pr-01-output.md) | `1730431a-09f4-52d0-b4cc-038c097e841f` |
+| [PR-02](pr-02-output.md) | `f9b701f3-5df2-535f-9eda-510761f1fc93` |
+| [PR-03](pr-03-output.md) | `bb2e07f2-6b2f-51b8-b0b4-bce07224bddb` |
+| [PR-04](pr-04-output.md) | `b8218a26-c1e3-56a6-ba66-a55ce221f520` |
+| [PR-05](pr-05-output.md) | `dc62a9c0-feef-599e-856b-04f4c44877ae` |
+
 **PR-03 — missing ADR citation.** LangSmith trace `bb2e07f2-6b2f-51b8-b0b4-bce07224bddb`, GitHub head `72d19b992b7af937438327676e17a709623331bd`.
 
 | Stage | Evidence from the trace |
